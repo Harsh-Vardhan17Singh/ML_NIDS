@@ -1,5 +1,10 @@
 # SentinelNIDS — Machine Learning Network Intrusion Detection System
 
+Final Report Presented on 4 dec at University
+
+
+
+
 **Authors - Harsh Vardhan Singh , Manish Kumar , Samarth Saxena , Siddhi Sharma , Sumit Soni**
 
 <div align="center">
